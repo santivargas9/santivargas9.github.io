@@ -1,7 +1,87 @@
+
 ---
-title: "santivargas9.github.io"
+title: "Santiago Vargas"
+title-block-style: none
+page-layout: full
 ---
 
-This is a Quarto website.
+::: {.portfolio-container}
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {.hero}
+
+::: {.eyebrow}
+ECONOMICS / DATA SCIENCE / AI
+:::
+
+# Santiago Vargas<span class="accent">.</span>
+
+::: {.hero-subtitle}
+Economist & Data Scientist
+:::
+
+::: {.hero-description}
+Bridging economic theory, statistical methods and
+artificial intelligence to understand complex systems
+and solve real-world problems.
+:::
+
+[Explore my work →](projects.qmd){.btn .btn-accent}
+[Research](research.qmd){.btn .btn-secondary-custom}
+
+:::
+
+::: {.section-label}
+AREAS OF EXPERTISE
+:::
+
+::: {.expertise-grid}
+
+::: {.expertise-card}
+[01 / ECONOMICS]{.card-label}
+
+### Applied Economics
+
+Econometrics, macroeconomic modeling and forecasting.
+:::
+
+::: {.expertise-card}
+[02 / INTELLIGENCE]{.card-label}
+
+### Machine Learning
+
+Predictive modeling, statistical learning and applied AI.
+:::
+
+::: {.expertise-card}
+[03 / SYSTEMS]{.card-label}
+
+### Data Engineering
+
+Data pipelines, distributed computing and MLOps.
+:::
+
+::: {.expertise-card}
+[04 / ACADEMIA]{.card-label}
+
+### Research & Teaching
+
+Scientific methodology, applied research and knowledge sharing.
+:::
+
+:::
+
+::: {.section-label}
+TECHNICAL STACK
+:::
+
+::: {.tech-stack}
+[Python]{.tech-tag}
+[R]{.tech-tag}
+[SQL]{.tech-tag}
+[Power BI]{.tech-tag}
+[Spark]{.tech-tag}
+[Docker]{.tech-tag}
+[Scikit-learn]{.tech-tag}
+:::
+
+:::

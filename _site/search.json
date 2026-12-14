@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Santiago Vargas",
+    "section": "",
+    "text": "ECONOMICS / DATA SCIENCE / AI\n\n\nSantiago Vargas.\n\nEconomist & Data Scientist\n\n\nBridging economic theory, statistical methods and artificial intelligence to understand complex systems and solve real-world problems.\n\nExplore my work → Research\n\n\n\nAREAS OF EXPERTISE\n\n\n\n01 / ECONOMICS\n\nApplied Economics\nEconometrics, macroeconomic modeling and forecasting.\n\n\n\n02 / INTELLIGENCE\n\nMachine Learning\nPredictive modeling, statistical learning and applied AI.\n\n\n\n03 / SYSTEMS\n\nData Engineering\nData pipelines, distributed computing and MLOps.\n\n\n\n04 / ACADEMIA\n\nResearch & Teaching\nScientific methodology, applied research and knowledge sharing.\n\n\n\n\nTECHNICAL STACK\n\n\nPython R SQL Power BI Spark Docker Scikit-learn"
+  },
+  {
+    "objectID": "lab.html",
+    "href": "lab.html",
+    "title": "LAB",
+    "section": "",
+    "text": "Content under development."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "RESEARCH",
+    "section": "",
+    "text": "Content under development."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "TEACHING",
+    "section": "",
+    "text": "Content under development."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "PROJECTS",
+    "section": "",
+    "text": "Content under development."
+  }
+]
