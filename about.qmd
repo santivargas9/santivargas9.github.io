@@ -1,5 +1,73 @@
+
 ---
-title: "About"
+title: "About me"
+page-layout: full
 ---
 
-About this site
+## Economist & Data Scientist
+
+I am an economist and data scientist based in Bogotá,
+Colombia, currently pursuing a Master's degree in
+Data Science.
+
+My professional interests lie at the intersection of
+economics, econometrics, statistical learning and
+artificial intelligence, with a focus on solving
+real-world problems through quantitative methods.
+
+## Professional experience
+
+### Banco de la República
+
+**Macroeconomic Modeling Department**
+
+Contributed to research and analytical work related
+to the estimation of the neutral interest rate and
+large-scale macroeconomic models.
+
+### Data Science & Business Intelligence
+
+Experience in data analysis, statistical modeling,
+data visualization and the development of analytical
+solutions to support decision-making.
+
+### Teaching
+
+Instructor in Machine Learning and Business Intelligence,
+with an emphasis on practical learning, reproducible
+methodologies and the development of educational resources.
+
+## Education
+
+### Master's in Data Science
+
+Currently pursuing.
+
+### Economics
+
+Undergraduate degree.
+
+## Research interests
+
+- Applied Economics and Econometrics
+- Artificial Intelligence
+- Statistical Learning
+- Macroeconomic Modeling
+- Financial Risk Modeling
+- Time Series and Forecasting
+- Distributed Data Processing
+
+## Technical skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, R, SQL |
+| Machine Learning | Scikit-learn |
+| Business Intelligence | Power BI, DAX |
+| Data Engineering | Spark, Docker |
+| Scientific Computing | Pandas, NumPy, Jupyter |
+| Version Control | Git, GitHub |
+
+## Professional links
+
+- [GitHub](https://github.com/santivargas9)

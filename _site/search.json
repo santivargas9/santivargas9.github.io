@@ -2,16 +2,9 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About me",
     "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Santiago Vargas",
-    "section": "",
-    "text": "ECONOMICS / DATA SCIENCE / AI\n\n\nSantiago Vargas.\n\nEconomist & Data Scientist\n\n\nBridging economic theory, statistical methods and artificial intelligence to understand complex systems and solve real-world problems.\n\nExplore my work → Research\n\n\n\nAREAS OF EXPERTISE\n\n\n\n01 / ECONOMICS\n\nApplied Economics\nEconometrics, macroeconomic modeling and forecasting.\n\n\n\n02 / INTELLIGENCE\n\nMachine Learning\nPredictive modeling, statistical learning and applied AI.\n\n\n\n03 / SYSTEMS\n\nData Engineering\nData pipelines, distributed computing and MLOps.\n\n\n\n04 / ACADEMIA\n\nResearch & Teaching\nScientific methodology, applied research and knowledge sharing.\n\n\n\n\nTECHNICAL STACK\n\n\nPython R SQL Power BI Spark Docker Scikit-learn"
+    "text": "I am an economist and data scientist based in Bogotá, Colombia, currently pursuing a Master’s degree in Data Science.\nMy professional interests lie at the intersection of economics, econometrics, statistical learning and artificial intelligence, with a focus on solving real-world problems through quantitative methods."
   },
   {
     "objectID": "lab.html",
@@ -40,5 +33,54 @@
     "title": "PROJECTS",
     "section": "",
     "text": "Content under development."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Santiago Vargas",
+    "section": "",
+    "text": "ECONOMICS / DATA SCIENCE / AI\n\n\nSantiago Vargas.\n\nEconomist & Data Scientist\n\n\nBridging economic theory, statistical methods and artificial intelligence to understand complex systems and solve real-world problems.\n\nExplore my work → Research\n\n\n\nAREAS OF EXPERTISE\n\n\n\n01 / ECONOMICS\n\nApplied Economics\nEconometrics, macroeconomic modeling and forecasting.\n\n\n\n02 / INTELLIGENCE\n\nMachine Learning\nPredictive modeling, statistical learning and applied AI.\n\n\n\n03 / SYSTEMS\n\nData Engineering\nData pipelines, distributed computing and MLOps.\n\n\n\n04 / ACADEMIA\n\nResearch & Teaching\nScientific methodology, applied research and knowledge sharing.\n\n\n\n\nTECHNICAL STACK\n\n\nPython R SQL Power BI Spark Docker Scikit-learn"
+  },
+  {
+    "objectID": "about.html#economist-data-scientist",
+    "href": "about.html#economist-data-scientist",
+    "title": "About me",
+    "section": "",
+    "text": "I am an economist and data scientist based in Bogotá, Colombia, currently pursuing a Master’s degree in Data Science.\nMy professional interests lie at the intersection of economics, econometrics, statistical learning and artificial intelligence, with a focus on solving real-world problems through quantitative methods."
+  },
+  {
+    "objectID": "about.html#professional-experience",
+    "href": "about.html#professional-experience",
+    "title": "About me",
+    "section": "Professional experience",
+    "text": "Professional experience\n\nBanco de la República\nMacroeconomic Modeling Department\nContributed to research and analytical work related to the estimation of the neutral interest rate and large-scale macroeconomic models.\n\n\nData Science & Business Intelligence\nExperience in data analysis, statistical modeling, data visualization and the development of analytical solutions to support decision-making.\n\n\nTeaching\nInstructor in Machine Learning and Business Intelligence, with an emphasis on practical learning, reproducible methodologies and the development of educational resources."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About me",
+    "section": "Education",
+    "text": "Education\n\nMaster’s in Data Science\nCurrently pursuing.\n\n\nEconomics\nUndergraduate degree."
+  },
+  {
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "About me",
+    "section": "Research interests",
+    "text": "Research interests\n\nApplied Economics and Econometrics\nArtificial Intelligence\nStatistical Learning\nMacroeconomic Modeling\nFinancial Risk Modeling\nTime Series and Forecasting\nDistributed Data Processing"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About me",
+    "section": "Technical skills",
+    "text": "Technical skills\n\n\n\nArea\nTechnologies\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nMachine Learning\nScikit-learn\n\n\nBusiness Intelligence\nPower BI, DAX\n\n\nData Engineering\nSpark, Docker\n\n\nScientific Computing\nPandas, NumPy, Jupyter\n\n\nVersion Control\nGit, GitHub"
+  },
+  {
+    "objectID": "about.html#professional-links",
+    "href": "about.html#professional-links",
+    "title": "About me",
+    "section": "Professional links",
+    "text": "Professional links\n\nGitHub"
   }
 ]
