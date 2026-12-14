@@ -8,11 +8,16 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - projects.qmd
-      - research.qmd
-      - teaching.qmd
-      - lab.qmd
+      - href: about.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: lab.qmd
+        text: Lab
     right:
       - icon: github
         href: https://github.com/santivargas9

@@ -204,3 +204,26 @@ body {
     padding: 20px 12px;
   }
 }
+/* Home page refinements */
+
+.portfolio-home #title-block-header {
+  display: none;
+}
+
+.portfolio-home .portfolio-container {
+  padding-top: 0;
+}
+
+.portfolio-home .hero {
+  padding: 45px 0 40px;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+}
+
+.tech-stack p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

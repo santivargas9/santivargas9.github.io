@@ -3,6 +3,7 @@
 title: "Santiago Vargas"
 title-block-style: none
 page-layout: full
+body-classes: portfolio-home
 ---
 
 ::: {.portfolio-container}
