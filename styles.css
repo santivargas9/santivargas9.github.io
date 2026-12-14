@@ -1,0 +1,229 @@
+/* css styles */
+
+/* =========================
+   SANTIAGO VARGAS | PORTFOLIO
+   ========================= */
+
+:root {
+  --portfolio-accent: #087f75;
+  --portfolio-bg: #f8fafc;
+  --portfolio-card: #ffffff;
+  --portfolio-text: #172438;
+  --portfolio-muted: #526377;
+  --portfolio-border: #dce3eb;
+}
+
+/* Dark mode */
+
+body.quarto-dark {
+  --portfolio-accent: #5eead4;
+  --portfolio-bg: #10151d;
+  --portfolio-card: #131b25;
+  --portfolio-text: #f1f5f9;
+  --portfolio-muted: #a0aec0;
+  --portfolio-border: #26323e;
+}
+
+body {
+  background: var(--portfolio-bg);
+  color: var(--portfolio-text);
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+/* Navigation */
+
+.navbar {
+  background: var(--portfolio-bg) !important;
+  border-bottom: 1px solid var(--portfolio-border);
+}
+
+.navbar-brand,
+.navbar .nav-link,
+.navbar .quarto-navigation-tool {
+  color: var(--portfolio-text) !important;
+}
+
+.navbar-brand {
+  font-weight: 650;
+  letter-spacing: -0.5px;
+}
+
+.navbar .nav-link.active {
+  color: var(--portfolio-accent) !important;
+}
+
+/* Main container */
+
+.portfolio-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 30px 24px 60px;
+}
+
+/* Hero */
+
+.hero {
+  padding: 65px 0 55px;
+}
+
+.eyebrow,
+.section-label,
+.card-label {
+  font-family: monospace;
+  color: var(--portfolio-accent);
+  font-size: 0.78rem;
+  letter-spacing: 1.5px;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  border: none;
+  margin: 20px 0 10px;
+}
+
+.accent {
+  color: var(--portfolio-accent);
+}
+
+.hero-subtitle {
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  color: var(--portfolio-muted);
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  max-width: 680px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--portfolio-muted);
+  margin-bottom: 28px;
+}
+
+/* Buttons */
+
+.btn-accent {
+  background: var(--portfolio-accent);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.quarto-dark .btn-accent {
+  color: #10151d;
+}
+
+.btn-secondary-custom {
+  color: var(--portfolio-text);
+  border: 1px solid var(--portfolio-border);
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.btn-accent:hover,
+.btn-secondary-custom:hover {
+  opacity: 0.85;
+}
+
+/* Expertise */
+
+.section-label {
+  margin: 30px 0 20px;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.expertise-card {
+  background: var(--portfolio-card);
+  border: 1px solid var(--portfolio-border);
+  border-radius: 10px;
+  padding: 28px;
+  transition: transform 0.2s,
+              border-color 0.2s;
+}
+
+.expertise-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--portfolio-accent);
+}
+
+.expertise-card h3 {
+  font-size: 1.35rem;
+  margin-top: 15px;
+  color: var(--portfolio-text);
+}
+
+.expertise-card p {
+  color: var(--portfolio-muted);
+  line-height: 1.6;
+}
+
+/* Technical stack */
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-tag {
+  border: 1px solid var(--portfolio-border);
+  background: var(--portfolio-card);
+  border-radius: 5px;
+  padding: 8px 14px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+/* Footer */
+
+.nav-footer {
+  border-top: 1px solid var(--portfolio-border);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 35px 0;
+  }
+
+  .portfolio-container {
+    padding: 20px 12px;
+  }
+}
+/* Home page refinements */
+
+.portfolio-home #title-block-header {
+  display: none;
+}
+
+.portfolio-home .portfolio-container {
+  padding-top: 0;
+}
+
+.portfolio-home .hero {
+  padding: 45px 0 40px;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+}
+
+.tech-stack p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
